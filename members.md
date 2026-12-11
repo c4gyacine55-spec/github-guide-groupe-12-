@@ -1,4 +1,4 @@
-# Team membres
+# Team members
 1_BOUHELASSA Anas
 2_BOUROUAG Youcef
 3_DJAMAI Mohamed Fayçal
